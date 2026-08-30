@@ -11,7 +11,7 @@
 
 ![Thailand](https://img.shields.io/badge/Based_in-Thailand-7F77DD?style=flat-square&labelColor=3C3489)
 ![Stage](https://img.shields.io/badge/Stage-Early_Startup-534AB7?style=flat-square&labelColor=26215C)
-![Internal Team](https://img.shields.io/badge/Internal_Team-~10-AFA9EC?style=flat-square&labelColor=3C3489)
+![Internal Team](https://img.shields.io/badge/Internal_Team-<10-AFA9EC?style=flat-square&labelColor=3C3489)
 ![Est](https://img.shields.io/badge/Est.-2019_(Reformed_2024)-7F77DD?style=flat-square&labelColor=26215C)
 
 </div>
