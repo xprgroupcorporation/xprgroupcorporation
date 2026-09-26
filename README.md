@@ -51,13 +51,13 @@ Not just a name. Three principles we actually work by.
 
 **SnapCursorX** *"The Cursor Workflow Engine"*  
 ![Status](https://img.shields.io/badge/Status-In_Development-AFA9EC?style=flat-square&labelColor=3C3489)
-![Version](https://img.shields.io/badge/Version-v0.8.1+_SE-534AB7?style=flat-square&labelColor=26215C)  
+![Version](https://img.shields.io/badge/Version-v0.9.2+_SE-534AB7?style=flat-square&labelColor=26215C)  
 Most cursor tools stop at auto-clicking. SnapCursorX doesn't. Build full workflow automation visually, with logic and markers, and zero code. Fast to start. Deep when you need it.
 
 ---
 
 **MAS Framework** *"Modular Architecture Standard"*  
-![Status](https://img.shields.io/badge/Status-Closed_Testing-AFA9EC?style=flat-square&labelColor=3C3489)
+![Status](https://img.shields.io/badge/Status-Test_Release-AFA9EC?style=flat-square&labelColor=3C3489)
 ![Version](https://img.shields.io/badge/Version-v2.0.0-534AB7?style=flat-square&labelColor=26215C)  
 A modular architecture standard built for serious Roblox development. Clean structure, multi-place support, scalable from solo projects to full teams.
 
