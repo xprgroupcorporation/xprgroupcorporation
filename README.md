@@ -66,7 +66,7 @@ A modular architecture standard built for serious Roblox development. Clean stru
 
 | Type | Link |
 |---|---|
-| 🌐 Website | [xprgroup.carrd.co](https://xprgroup.carrd.co/) |
+| 🌐 Website | [xpr.xprgroupcorporation.workers.dev](https://xpr.xprgroupcorporation.workers.dev) |
 | 💬 XPR Studio Discord | [discord.gg/YqbkxwRKgW](https://discord.gg/YqbkxwRKgW) |
 | 📺 YouTube | [@XPR_Studio](https://www.youtube.com/@XPR_Studio) |
 | 📸 Instagram | [@__.xprstudio](https://www.instagram.com/__.xprstudio/) |
